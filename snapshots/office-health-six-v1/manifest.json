@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "canopy.publication",
+  "scenario_id": "white_city_indoor",
+  "snapshot": "office-health-six-v1",
+  "representation": "synthetic-indoor-cohort-replay",
+  "source": "https://github.com/dodgykid101/indoor/tree/4396882365350f1104b547f99fc286a711abafd5",
+  "bytes": 1926160,
+  "files": [
+    {
+      "path": "health/cohort.json",
+      "viewer_path": "scenes/white_city_indoor/health/cohort.json",
+      "bytes": 1926160,
+      "sha256": "3fde91e151055870b4030eb27cbe6fd065955e6acf72484d2a71951f4e34d49c"
+    }
+  ]
+}
