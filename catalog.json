@@ -1,0 +1,17 @@
+{
+  "scenario_id": "white_city_indoor",
+  "snapshots": [
+    {
+      "id": "office-floor-six-times-v1",
+      "manifest": "snapshots/office-floor-six-times-v1/manifest.json",
+      "sha256": "18a2f8c20a53202f749769ef53803d436868ffe5de69fcb5a7f416c783947217",
+      "bytes": 559194539,
+      "files": 1680
+    }
+  ],
+  "schema_version": "1.0.0",
+  "kind": "canopy.scenario-data",
+  "title": "White City indoor office",
+  "canopy": "https://github.com/CANOPY-WORLD/canopy",
+  "viewer_url": "https://canopy-world.github.io/canopy/"
+}
