@@ -7,6 +7,13 @@
       "sha256": "18a2f8c20a53202f749769ef53803d436868ffe5de69fcb5a7f416c783947217",
       "bytes": 559194539,
       "files": 1680
+    },
+    {
+      "id": "office-health-six-v1",
+      "manifest": "snapshots/office-health-six-v1/manifest.json",
+      "sha256": "561419c925387d2eaef9ac3aa6f6a3f356871085564f169e085c652aa4647181",
+      "bytes": 1926160,
+      "files": 1
     }
   ],
   "schema_version": "1.0.0",
